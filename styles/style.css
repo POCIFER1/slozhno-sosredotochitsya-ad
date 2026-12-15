@@ -112,11 +112,11 @@
   font-size: var(--display-size);
   font-weight: bold;
   line-height: 0.825;
-  text-shadow: 2px 2px 0 var(--accent-color);
+  text-shadow: 2px 2px 0 var(--display-shadow-color, var(--accent-color));
 }
 
 .header__title {
-  text-shadow: 4px 4px 0 var(--accent-color);
+  text-shadow: 4px 4px 0 var(--display-shadow-color, var(--accent-color));
 }
 
 .header__intro {

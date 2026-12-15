@@ -27,3 +27,15 @@
   --recording-display: none;
   color-scheme: light;
 }
+
+@media (width >= 1024px) and (prefers-color-scheme: light) {
+  :root:not(.theme-dark) {
+    --display-shadow-color: #ff0070;
+  }
+}
+
+@media (width >= 1024px) {
+  :root.theme-light {
+    --display-shadow-color: #ff0070;
+  }
+}
